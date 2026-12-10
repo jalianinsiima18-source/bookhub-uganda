@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore books, textbooks and educational materials at BOOKHUB Uganda.">
+
+    <title>Our Books | BOOKHUB Uganda</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            BOOKHUB<span> Uganda</span>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-banner">
+
+            <h1>Explore Our Books</h1>
+
+            <p>Find the knowledge and inspiration you're looking for.</p>
+
+        </section>
+
+
+        <!-- Book Search -->
+        <section class="book-section">
+
+            <h2>Our Book Collection</h2>
+
+            <div class="search-container">
+
+                <input type="text" id="bookSearch" placeholder="Search for a book..." aria-label="Search books">
+
+                <button onclick="searchBooks()">Search</button>
+
+            </div>
+
+
+            <!-- Books -->
+            <div class="book-container" id="bookContainer">
+
+                <article class="book-card" data-category="computer-science">
+
+                    <div class="book-cover">
+                        <img src="images/introduction-to-computer-science.jpg"
+                            alt="Introduction to Computer Science textbook cover">
+                    </div>
+
+                    <h3>Introduction to Computer Science</h3>
+
+                    <p>Category: Computer Studies</p>
+
+                    <p class="price">UGX 35,000</p>
+
+                    <button onclick="orderBook('Introduction to Computer Science')">
+                        Order Book
+                    </button>
+
+                </article>
+
+
+                <article class="book-card" data-category="mathematics">
+
+                    <div class="book-cover">
+                        <img src="images/advanced-mathematics.jpg" alt="Advanced Mathematics textbook cover">
+                    </div>
+
+                    <h3>Advanced Mathematics</h3>
+
+                    <p>Category: Mathematics</p>
+
+                    <p class="price">UGX 28,000</p>
+
+                    <button onclick="orderBook('Advanced Mathematics')">
+                        Order Book
+                    </button>
+
+                </article>
+
+
+                <article class="book-card" data-category="languages">
+
+                    <div class="book-cover">
+                        <img src="images/english-grammar.jpg" alt="English Grammar textbook cover">
+                    </div>
+
+                    <h3>English Grammar</h3>
+
+                    <p>Category: Languages</p>
+
+                    <p class="price">UGX 20,000</p>
+
+                    <button onclick="orderBook('English Grammar')">
+                        Order Book
+                    </button>
+
+                </article>
+
+
+                <article class="book-card" data-category="business">
+
+                    <div class="book-cover">
+                        <img src="images/principles-of-economics.jpg" alt="Principles of Economics textbook cover">
+                    </div>
+
+                    <h3>Principles of Economics</h3>
+
+                    <p>Category: Business</p>
+
+                    <p class="price">UGX 30,000</p>
+
+                    <button onclick="orderBook('Principles of Economics')">
+                        Order Book
+                    </button>
+
+                </article>
+
+                <!-- COMPUTER SCIENCE BOOKS -->
+
+                <article class="book-card" data-category="computer-science">
+                    <div class="book-cover">
+                        <img src="images/introduction-to-programming.jpg" alt="Introduction to Programming book cover">
+                    </div>
+                    <h3>Introduction to Programming</h3>
+                    <p>Category: Computer Science</p>
+                    <p class="price">UGX 32,000</p>
+                    <button onclick="orderBook('Introduction to Programming')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="computer-science">
+                    <div class="book-cover">
+                        <img src="images/database-management-systems.jpg"
+                            alt="Database Management Systems textbook cover">
+                    </div>
+                    <h3>Database Management Systems</h3>
+                    <p>Category: Computer Science</p>
+                    <p class="price">UGX 40,000</p>
+                    <button onclick="orderBook('Database Management Systems')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="computer-science">
+                    <div class="book-cover">
+                        <img src="images/web-development-fundamentals.jpg"
+                            alt="Web Development Fundamentals textbook cover">
+                    </div>
+                    <h3>Web Development Fundamentals</h3>
+                    <p>Category: Computer Science</p>
+                    <p class="price">UGX 38,000</p>
+                    <button onclick="orderBook('Web Development Fundamentals')">Order Book</button>
+                </article>
+
+
+                <!-- MATHEMATICS BOOKS -->
+
+                <article class="book-card" data-category="mathematics">
+                    <div class="book-cover">
+                        <img src="images/pure-mathematics.jpg" alt="Pure Mathematics textbook cover">
+                    </div>
+                    <h3>Pure Mathematics</h3>
+                    <p>Category: Mathematics</p>
+                    <p class="price">UGX 30,000</p>
+                    <button onclick="orderBook('Pure Mathematics')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="mathematics">
+                    <div class="book-cover">
+                        <img src="images/statistics-for-beginners.jpg" alt="Statistics for Beginners textbook cover">
+                    </div>
+                    <h3>Statistics for Beginners</h3>
+                    <p>Category: Mathematics</p>
+                    <p class="price">UGX 27,000</p>
+                    <button onclick="orderBook('Statistics for Beginners')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="mathematics">
+                    <div class="book-cover">
+                        <img src="images/calculus-and-algebra.jpg" alt="Calculus and Algebra textbook cover">
+                    </div>
+                    <h3>Calculus and Algebra</h3>
+                    <p>Category: Mathematics</p>
+                    <p class="price">UGX 35,000</p>
+                    <button onclick="orderBook('Calculus and Algebra')">Order Book</button>
+                </article>
+
+
+                <!-- LANGUAGE BOOKS -->
+
+                <article class="book-card" data-category="languages">
+                    <div class="book-cover">
+                        <img src="images/advanced-english-grammar.jpg" alt="Advanced English Grammar textbook cover">
+                    </div>
+                    <h3>Advanced English Grammar</h3>
+                    <p>Category: Languages</p>
+                    <p class="price">UGX 25,000</p>
+                    <button onclick="orderBook('Advanced English Grammar')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="languages">
+                    <div class="book-cover">
+                        <img src="images/english-communication-skills.jpg"
+                            alt="English Communication Skills textbook cover">
+                    </div>
+                    <h3>English Communication Skills</h3>
+                    <p>Category: Languages</p>
+                    <p class="price">UGX 22,000</p>
+                    <button onclick="orderBook('English Communication Skills')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="languages">
+                    <div class="book-cover">
+                        <img src="images/practical-english-writing.jpg" alt="Practical English Writing textbook cover">
+                    </div>
+                    <h3>Practical English Writing</h3>
+                    <p>Category: Languages</p>
+                    <p class="price">UGX 24,000</p>
+                    <button onclick="orderBook('Practical English Writing')">Order Book</button>
+                </article>
+
+
+                <!-- BUSINESS BOOKS -->
+
+                <article class="book-card" data-category="business">
+                    <div class="book-cover">
+                        <img src="images/principles-of-accounting.jpg" alt="Principles of Accounting textbook cover">
+                    </div>
+                    <h3>Principles of Accounting</h3>
+                    <p>Category: Business</p>
+                    <p class="price">UGX 33,000</p>
+                    <button onclick="orderBook('Principles of Accounting')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="business">
+                    <div class="book-cover">
+                        <img src="images/business-management.jpg" alt="Business Management textbook cover">
+                    </div>
+                    <h3>Business Management</h3>
+                    <p>Category: Business</p>
+                    <p class="price">UGX 36,000</p>
+                    <button onclick="orderBook('Business Management')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="business">
+                    <div class="book-cover">
+                        <img src="images/entrepreneurship-studies.jpg" alt="Entrepreneurship Studies textbook cover">
+                    </div>
+                    <h3>Entrepreneurship Studies</h3>
+                    <p>Category: Business</p>
+                    <p class="price">UGX 29,000</p>
+                    <button onclick="orderBook('Entrepreneurship Studies')">Order Book</button>
+                </article>
+
+
+                <!-- SCIENCE BOOKS -->
+
+                <article class="book-card" data-category="science">
+                    <div class="book-cover">
+                        <img src="images/introduction-to-biology.jpg" alt="Introduction to Biology textbook cover">
+                    </div>
+                    <h3>Introduction to Biology</h3>
+                    <p>Category: Science</p>
+                    <p class="price">UGX 31,000</p>
+                    <button onclick="orderBook('Introduction to Biology')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="science">
+                    <div class="book-cover">
+                        <img src="images/basic-chemistry.jpg" alt="Basic Chemistry textbook cover">
+                    </div>
+                    <h3>Basic Chemistry</h3>
+                    <p>Category: Science</p>
+                    <p class="price">UGX 34,000</p>
+                    <button onclick="orderBook('Basic Chemistry')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="science">
+                    <div class="book-cover">
+                        <img src="images/fundamentals-of-physics.jpg" alt="Fundamentals of Physics textbook cover">
+                    </div>
+                    <h3>Fundamentals of Physics</h3>
+                    <p>Category: Science</p>
+                    <p class="price">UGX 37,000</p>
+                    <button onclick="orderBook('Fundamentals of Physics')">Order Book</button>
+                </article>
+
+
+                <!-- NOVELS AND LITERATURE -->
+
+                <article class="book-card" data-category="literature">
+                    <div class="book-cover">
+                        <img src="images/things-fall-apart.jpg" alt="Things Fall Apart by Chinua Achebe">
+                    </div>
+                    <h3>Things Fall Apart</h3>
+                    <p>Category: Novels & Literature</p>
+                    <p class="price">UGX 26,000</p>
+                    <button onclick="orderBook('Things Fall Apart')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="literature">
+                    <div class="book-cover">
+                        <img src="images/selected-african-short-stories.jpg"
+                            alt="Selected African Short Stories book cover">
+                    </div>
+                    <h3>Selected African Short Stories</h3>
+                    <p>Category: Novels & Literature</p>
+                    <p class="price">UGX 28,000</p>
+                    <button onclick="orderBook('Selected African Short Stories')">Order Book</button>
+                </article>
+
+                <article class="book-card" data-category="literature">
+                    <div class="book-cover">
+                        <img src="images/poetry-and-creative-writing.jpg" alt="Poetry and Creative Writing book cover">
+                    </div>
+                    <h3>Poetry and Creative Writing</h3>
+                    <p>Category: Novels & Literature</p>
+                    <p class="price">UGX 23,000</p>
+                    <button onclick="orderBook('Poetry and Creative Writing')">Order Book</button>
+                </article>
+                </article>
+
+
+            </div>
+
+            <p id="noResults" hidden>No books found. Try another search.</p>
+            <div id="orderMessage" style="display: none;"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 BOOKHUB Uganda. All Rights Reserved.</p>
+
+        <p>Knowledge Begins With Reading.</p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
